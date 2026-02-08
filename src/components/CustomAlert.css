@@ -1,0 +1,186 @@
+.custom-alert-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  padding: 1rem;
+  backdrop-filter: blur(4px);
+}
+
+.custom-alert-modal {
+  background: white;
+  border-radius: 16px;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  animation: alertSlideIn 0.3s ease-out;
+}
+
+@keyframes alertSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.custom-alert-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 2rem 1rem 2rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.custom-alert-header.success {
+  background: linear-gradient(135deg, #d4edda, #c3e6cb);
+}
+
+.custom-alert-header.error {
+  background: linear-gradient(135deg, #f8d7da, #f5c6cb);
+}
+
+.custom-alert-header.warning {
+  background: linear-gradient(135deg, #fff3cd, #ffeaa7);
+}
+
+.custom-alert-header.info {
+  background: linear-gradient(135deg, #d1ecf1, #bee5eb);
+}
+
+.alert-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.alert-icon i {
+  font-size: 1.5rem;
+}
+
+.success .alert-icon i {
+  color: #28a745;
+}
+
+.error .alert-icon i {
+  color: #dc3545;
+}
+
+.warning .alert-icon i {
+  color: #ffc107;
+}
+
+.info .alert-icon i {
+  color: #17a2b8;
+}
+
+.alert-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.custom-alert-body {
+  padding: 1.5rem 2rem;
+}
+
+.alert-message {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  text-align: left;
+}
+
+.custom-alert-footer {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  padding: 1rem 2rem 2rem 2rem;
+  background: #fafafa;
+}
+
+.custom-alert-footer .btn {
+  min-width: 80px;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: none;
+}
+
+.btn-outline {
+  background: white;
+  color: #666;
+  border: 2px solid #ddd;
+}
+
+.btn-outline:hover {
+  background: #f8f9fa;
+  border-color: #999;
+  color: #333;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  border: 2px solid transparent;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #0056b3, #004085);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.btn-cancel {
+  margin-right: auto;
+}
+
+/* 响应式设计 */
+@media (max-width: 480px) {
+  .custom-alert-modal {
+    margin: 1rem;
+    max-width: calc(100vw - 2rem);
+  }
+  
+  .custom-alert-header {
+    padding: 1.5rem 1.5rem 1rem 1.5rem;
+  }
+  
+  .custom-alert-body {
+    padding: 1rem 1.5rem;
+  }
+  
+  .custom-alert-footer {
+    padding: 1rem 1.5rem 1.5rem 1.5rem;
+    flex-direction: column;
+  }
+  
+  .custom-alert-footer .btn {
+    width: 100%;
+  }
+  
+  .btn-cancel {
+    margin-right: 0;
+    order: 2;
+  }
+}

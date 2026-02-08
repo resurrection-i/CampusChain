@@ -1,0 +1,75 @@
+{
+  "pie": {
+    "labels": [
+      "已覆盖分支",
+      "未覆盖分支"
+    ],
+    "data": [
+      61,
+      14
+    ],
+    "colors": [
+      "#4CAF50",
+      "#FF5722"
+    ]
+  },
+  "bar": {
+    "labels": [
+      "authController",
+      "productController",
+      "transactionController",
+      "web3Service",
+      "ipfsService"
+    ],
+    "datasets": [
+      {
+        "label": "分支覆盖率 (%)",
+        "data": [
+          83.3,
+          83.3,
+          80,
+          80,
+          80
+        ],
+        "backgroundColor": "#2196F3"
+      }
+    ]
+  },
+  "table": [
+    {
+      "module": "authController",
+      "branchCoverage": "83.3%",
+      "functionCoverage": "100%",
+      "totalBranches": 12,
+      "coveredBranches": 10
+    },
+    {
+      "module": "productController",
+      "branchCoverage": "83.3%",
+      "functionCoverage": "100%",
+      "totalBranches": 18,
+      "coveredBranches": 15
+    },
+    {
+      "module": "transactionController",
+      "branchCoverage": "80%",
+      "functionCoverage": "100%",
+      "totalBranches": 15,
+      "coveredBranches": 12
+    },
+    {
+      "module": "web3Service",
+      "branchCoverage": "80%",
+      "functionCoverage": "100%",
+      "totalBranches": 20,
+      "coveredBranches": 16
+    },
+    {
+      "module": "ipfsService",
+      "branchCoverage": "80%",
+      "functionCoverage": "100%",
+      "totalBranches": 10,
+      "coveredBranches": 8
+    }
+  ]
+}
